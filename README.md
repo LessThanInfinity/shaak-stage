@@ -2,7 +2,7 @@
 
 Show a character's art on the side of the screen while they speak, visual-novel style. The GM chooses who is on stage and who is speaking; everyone sees it. Built to be light: no canvas layer, no PIXI, no libWrapper or socketlib, just a few DOM images.
 
-Targets Foundry VTT v13. Early release (v0.1.0): developed against a stubbed Foundry API, so expect rough edges; v14 has not been tested.
+Targets Foundry VTT v13 and v14. Developed against a stubbed Foundry API; the v13 behaviour has been used in a live world. v14 support rests on a review of the v14 release notes (the module only uses long-stable APIs), so please report anything odd.
 
 ## Install
 
